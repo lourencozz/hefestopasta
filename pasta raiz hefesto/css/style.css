@@ -1,0 +1,78 @@
+body{
+    color: #F9E342;
+    background-color: #9D6B3B;
+    padding-top: 70px;
+    font-family: "Kumar One", serif;
+    }
+       
+h2{ text-align: center;
+    color: #F4A84D;
+    font-weight: bolder;
+    border-color: #C94129;
+    border-style: ridge;
+    margin-left: 700px;
+    margin-right: 700px;
+}
+nav a {
+  color: #C94129;
+  margin: 0 10px;
+}
+nav a:hover {
+  color: #F9E342;
+}
+h1{ font-weight: bolder;
+    text-align: center;
+    color: black;
+    background-color: #d9d9d9;
+    margin-top: 0px;
+    border-style: ridge;
+    border-color: #F9E342;
+}
+#icone{
+    float: right;
+    height: 60px;
+    width: 60px;
+}
+.texto{
+    text-align: center;
+    display: flex;
+    align-items: center;
+img{width: 200px;
+    margin-right: 20px;}
+}
+.lista{
+    
+    width: 900px;
+    margin: auto;
+    text-align: center;
+    img{
+    width: 400px;}
+}
+.bordas_imagem{
+    border: 5px;
+    border-style: outset;
+    border-color: #F9E342;
+}
+.galeria img{
+    
+    margin: 20px;
+    border: 3px solid gold;
+}
+.galeria {
+    width: 380px;
+    height: 380px;
+    margin: 50px;
+    border: 5px outset #F9E342;
+    
+    }
+.correntes{
+    background-image: url("../imagens/corrente.png");
+}
+header{
+    margin: 0px ;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    width: 100%;
+}
